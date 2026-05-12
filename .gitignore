@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+app/build/
+.gradle-user-home/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android
+local.properties
+*.apk
+*.keystore
+*.jks
+captures/
+.cxx/
+.externalNativeBuild/
+.kotlin/
+.android/
+.adb-home/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

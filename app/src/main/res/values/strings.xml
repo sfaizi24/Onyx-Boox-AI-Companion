@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BooxClaw</string>
+    <string name="accessibility_description">BooxClaw reading companion. Provides a floating button to capture the screen and discuss content with Claude AI via a remote OpenClaw Gateway.</string>
+    <string name="gateway_remote_section_label">Gateway</string>
+    <string name="gateway_remote_url_label">Gateway URL</string>
+    <string name="gateway_remote_url_hint">wss://your-gateway.example/ws</string>
+    <string name="gateway_remote_token_label">Gateway Token</string>
+    <string name="gateway_agent_name_label">Agent Name</string>
+    <string name="gateway_remote_token_hint">Paste the device token</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_capturing">Capturing...</string>
+    <string name="status_thinking">Thinking...</string>
+    <string name="btn_enable_service">Enable Accessibility Service</string>
+    <string name="btn_test_connection">Test Connection</string>
+    <string name="chat_hint">Ask about this page...</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_capture">Capture</string>
+    <string name="btn_select">Select</string>
+    <string name="btn_close">Close</string>
+    <string name="drag_handle_label">BooxClaw  &#8801;</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_new">New</string>
+    <string name="btn_session_boox">boox</string>
+    <string name="btn_model_sonnet">Sonnet</string>
+    <string name="btn_thinking_default">Default</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_text_smaller">A-</string>
+    <string name="btn_text_larger">A+</string>
+</resources>
